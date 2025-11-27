@@ -1,0 +1,189 @@
+*{
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    margin: 0%;
+    text-decoration: none;
+}
+body{
+    background:#6908f1;
+    color: white;
+    
+}
+.video-container{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    padding:0%;
+    margin: 0%;
+}
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    
+}
+.navitems,.ulitems{
+    padding: 10px;
+    
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+.listitems1{
+    display: inline-block;
+}
+nav ul li a {
+    
+    color: #010808;
+    text-decoration: none;
+    font-size: 18px;
+}
+.ulitems{
+    border: 2px solid white;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #00c6ff, #6a00ff);
+    
+}
+nav ul li a:hover {
+    color: white;
+    transform: scale(1.1);
+    text-shadow: 0 0 8px #00eaff;
+}
+h1{
+    background: linear-gradient(90deg,rgb(70, 241, 27) 31%, rgb(231, 209, 10) 64%);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-weight:900;
+}
+.intro{
+    text-align: center;
+    font-weight: 700;
+    font-size: larger;
+}
+.subtit{
+    color: #d0f30b;
+    font-size:x-large;
+    margin: 5px;
+    padding: 5px;
+
+}
+.abt{
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 10px;
+    font-size: larger;
+    text-indent: 50px;
+}
+.listitems2{
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 10px;
+    font-size: larger;
+    
+}
+.github{
+    font-size: larger;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    width: 200px;
+}
+.github:hover{
+    color: #080808;
+}
+.ordlist{
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: larger;
+    text-indent: 50px;
+}
+.dlist{
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: larger;
+    
+}
+dd{
+    text-indent: 20px;
+}
+dt{
+    padding: 10px;
+}
+.listitems4{
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 10px;
+    font-size: larger;
+}
+.listitems5{
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #ffffff;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 10px;
+    font-size: larger;
+}
+a{
+    color: #ffffff;
+}
+.connect{
+    font-size: larger;
+    color: #d0f30b;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    display: flex;
+    gap: 50px;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.conlink{
+    border: 1px solid black;
+    border-radius: 10px;
+    
+}
+.conlink:hover{
+    box-shadow:2px 3px 30px white;
+}
+footer{
+    border: 0px solid black;
+    width: 58px;
+    border-radius: 10px;
+    
+}
+footer:hover{
+    box-shadow:2px 3px 30px white;
+}
